@@ -50,6 +50,7 @@ ZZZzz /,`.-'`'    -.  ;-;;,_                                 \  _T_/-._( (
  - [Samsung Research Website](https://research.samsung.com/research-papers/HiMAE-Hierarchical-Masked-Autoencoders-Discover-Resolution-Specific-Structure-in-Wearable-Time-Series)
  - [Samsung Research Blog](https://research.samsung.com/blog/The-Resolution-Hypothesis-Discovering-how-Time-Scale-Maps-to-Health-Outcomes)
  - [Samsung Research X Post](https://x.com/samsungresearch/status/2022118421496988134)
+ - [Medium Article](https://medium.com/@shuai.wang.us/small-models-on-the-wrist-point-to-personal-ais-future-local-trusted-continuous-and-44f5d8b8b8e1)
 
 ### GlucoFM
 - [Google Blog](https://research.google/blog/glucofm-foundation-model-for-continuous-glucose-monitoring/)
